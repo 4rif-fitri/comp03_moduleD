@@ -1,0 +1,35 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+table,th,td{
+    padding: 5px 10px;
+}
+table input, table select{
+    padding: 5px;
+}
+body{
+    background-color: beige;
+}
+
+header{
+    box-shadow: 2px 2px 10px 1px rgba(0,0,0,0.7);
+}
+header h2{
+    background-color: rgb(224, 209, 69);
+    padding: 0;
+    margin: 0;
+}
+header nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+}
+header nav a{
+    color: black;
+    text-decoration: none;
+}
+header nav a:hover{
+    text-decoration: underline;
+}
